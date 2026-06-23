@@ -6,6 +6,7 @@ from typing import List
 from fastapi import FastAPI, File, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
+from fastapi.staticfiles import StaticFiles
 
 from . import llm, store
 from .chat import answer_question, stream_answer
@@ -87,3 +88,12 @@ def documents() -> List[dict]:
 def delete_document(doc_id: str) -> dict:
     store.delete_document(doc_id)
     return {"deleted": doc_id}
+
+
+# Serve the built frontend (frontend/dist) same-origin, so the phone hits a
+# single URL over Tailscale and the relative /api + /health calls just work.
+# Mounted last so it never shadows the API routes above. html=True makes "/"
+# return index.html (SPA entrypoint).
+_FRONTEND_DIST = Path(__file__).resolve().parents[2] / "frontend" / "dist"
+if _FRONTEND_DIST.is_dir():
+    app.mount("/", StaticFiles(directory=str(_FRONTEND_DIST), html=True), name="frontend")

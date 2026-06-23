@@ -1,7 +1,9 @@
 import { Citation, DocumentInfo, HealthInfo, UploadResponse } from "./types";
 
-// Relative URLs are proxied to the backend by Vite (see vite.config.ts).
-const BASE = "";
+// In dev, BASE is "" and relative URLs are proxied to the backend by Vite
+// (see vite.config.ts). In a hosted build (e.g. Vercel) there is no same-origin
+// backend, so set VITE_API_BASE to the backend's public URL at build time.
+const BASE = (import.meta.env.VITE_API_BASE ?? "").replace(/\/$/, "");
 
 export async function getHealth(): Promise<HealthInfo> {
   const r = await fetch(`${BASE}/health`);
