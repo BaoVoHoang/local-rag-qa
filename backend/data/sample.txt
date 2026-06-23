@@ -1,0 +1,57 @@
+Northwind Robotics — Company Handbook (Public Excerpt)
+
+About the Company
+Northwind Robotics is a privately held company founded in 2014 by Dr. Elena
+Marsh and Tomas Reyes. The company is headquartered in Portland, Oregon, with a
+secondary engineering office in Tallinn, Estonia. As of 2025, Northwind Robotics
+employs 412 people across both locations. The company's mission is to build
+affordable warehouse automation for small and mid-sized businesses.
+
+Products
+Northwind Robotics sells three flagship products. The first is the Otter-1, a
+compact autonomous floor robot designed for indoor inventory scanning. The
+Otter-1 has a battery life of 9 hours on a single charge and can scan up to
+4,000 shelf locations per shift. The second product is the Heron arm, a
+six-axis robotic arm with a maximum payload of 12 kilograms, used for picking
+and packing tasks. The third product is FleetOS, the cloud software platform
+that coordinates fleets of Otter-1 robots and Heron arms in real time.
+
+Pricing
+The Otter-1 robot is sold for 18,500 US dollars per unit. The Heron arm starts
+at 27,000 US dollars. FleetOS is licensed as an annual subscription priced at
+2,400 US dollars per robot per year. Volume discounts of up to 20 percent are
+available for orders of ten or more units.
+
+Support and Service
+Northwind Robotics provides technical support Monday through Friday, from 6 AM to
+8 PM Pacific Time. Emergency hardware support is available 24 hours a day for
+customers on the Premium support tier. The standard warranty covers all hardware
+defects for two years from the date of purchase. Customers can reach support by
+email at support@northwindrobotics.example or by phone.
+
+Return Policy
+Hardware may be returned within 30 days of delivery for a full refund, provided
+the unit is undamaged and returned in its original packaging. Software
+subscriptions are non-refundable once activated, but may be cancelled at any time
+to stop future billing. Return shipping costs are paid by the customer unless the
+return is due to a manufacturing defect.
+
+Leadership
+The current Chief Executive Officer is Dr. Elena Marsh, who also serves as Chair
+of the Board. The Chief Technology Officer is Tomas Reyes. The Chief Operating
+Officer, Priya Nair, joined the company in 2019 after leading operations at a
+major logistics firm. The company's headquarters address is 1200 Industrial Way,
+Portland, Oregon.
+
+Sustainability
+Northwind Robotics committed in 2022 to becoming carbon neutral by 2030. All
+Otter-1 robots are built with a recyclable aluminum frame, and the company runs
+a battery take-back program that recycles spent battery packs at no cost to the
+customer.
+
+Hiring
+Northwind Robotics typically hires software engineers, mechanical engineers, and
+field service technicians. The standard interview process consists of four
+stages: an initial recruiter screen, a technical phone interview, an onsite or
+virtual panel, and a final conversation with a hiring manager. New engineers
+complete a two-week onboarding program before joining a product team.
